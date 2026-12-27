@@ -28,6 +28,8 @@ dependencies {
 	implementation("org.springframework.boot:spring-boot-starter-webmvc")
 	// Spring data
 	implementation("org.springframework.boot:spring-boot-starter-data-jpa")
+    // For MS SQL DB
+	runtimeOnly("com.microsoft.sqlserver:mssql-jdbc")
 
 	compileOnly("org.projectlombok:lombok")
 	annotationProcessor("org.projectlombok:lombok")
